@@ -1,0 +1,21 @@
+{
+  "name": "踏马跨年",
+  "symbol": "TMKN",
+  "description": "踏马跨年 (TMKN) 是一款基于 Solana 的 Meme Token，寓意骏马向前，跨越新年，图个好彩头。",
+  "image": "https://raw.githubusercontent.com/maodou2111-png/tmkn-assets/refs/heads/main/llgogo.png",
+  "external_url": "https://github.com/maodou2111-png/tmkn-assets",
+  "attributes": [
+    {
+      "trait_type": "Theme",
+      "value": "New Year"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Meme"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Solana"
+    }
+  ]
+}
